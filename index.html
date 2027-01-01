@@ -13,7 +13,7 @@
 <title>رسالة اليقين | Online Quran & Arabic Classes for Europe & America — تعليم القرآن والعربية أونلاين</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
 <style>
 :root{
   color-scheme:light dark;
@@ -288,6 +288,23 @@ body{background:linear-gradient(180deg,#fffaf0 0%,#eef7f4 35%,#fdf3e3 70%,#eef2f
 .road span{background:linear-gradient(135deg,#c9a24b,#e8c877);color:#17302c;font-weight:700;border-radius:999px;padding:10px 18px}
 .stickycta{position:fixed;bottom:14px;inset-inline-start:14px;z-index:60;background:linear-gradient(135deg,#0e5a52,#0b3d3a);color:#fff!important;padding:13px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid #c9a24b;box-shadow:0 10px 26px rgba(0,0,0,.3)}
 @media(max-width:760px){.statsbar{grid-template-columns:repeat(2,1fr)}.upgrid{grid-template-columns:1fr}.stat b{font-size:28px}}
+</style><style>/*upgrade-v3*/
+body{background:linear-gradient(180deg,#fdf6e3 0%,#eef7f2 35%,#fdf6e3 70%,#e8f3ee 100%)!important;font-family:"Cairo","Tajawal",sans-serif!important}
+h1,h2,h3,.qtitle,.title{font-family:"Amiri","Cairo",serif!important}
+.section,.qsec{background:transparent!important}
+.qgrid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:8px 4px 20px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.qgrid>.qcard,.qgrid>.qcat{flex:0 0 300px;scroll-snap-align:start}
+@media(max-width:760px){.qgrid>.qcard,.qgrid>.qcat{flex-basis:82vw}}
+.qsec .qlead::after{content:"  ← اسحب من الجنب لعرض المزيد →";color:#0e5a52;font-weight:700;font-size:14px}
+.trial{background:linear-gradient(135deg,#0b3d3a,#0e5a52)!important;border:2px solid #c9a24b;border-radius:26px;padding:34px 26px;box-shadow:0 18px 44px rgba(11,61,58,.35);color:#fff}
+.trial h2,.trial .lead{color:#fff!important}
+.trial-form input,.trial-form select,.trial-form textarea{border-radius:14px!important;border:2px solid #c9a24b!important;padding:14px!important;background:#fffdf5!important;font-family:"Cairo",sans-serif!important}
+.trial-form button{background:linear-gradient(135deg,#c9a24b,#e8c877)!important;color:#17302c!important;font-weight:900;border-radius:999px;padding:15px 34px;font-size:18px}
+.pricegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto;padding:0 16px}
+.pricecard{background:#fff;border-radius:22px;padding:28px 20px;text-align:center;border-top:6px solid #0e5a52;box-shadow:0 12px 30px rgba(0,0,0,.1)}
+.pricecard.hot{border-top-color:#c9a24b;transform:scale(1.04);background:linear-gradient(180deg,#fff8e6,#fff)}
+.pricecard .amt{font-size:44px;font-weight:900;color:#0b3d3a}.pricecard ul{list-style:none;padding:0;line-height:2;color:#444}
+@media(max-width:760px){.pricegrid{grid-template-columns:1fr}.pricecard.hot{transform:none}}
 </style></head>
 <body>
 <header>
@@ -372,7 +389,13 @@ body{background:linear-gradient(180deg,#fffaf0 0%,#eef7f4 35%,#fdf3e3 70%,#eef2f
     <div class="grid plans" id="plansGrid"></div>
   </section>
 
-  <section class="section" id="faq">
+  <section class="section reveal" dir="rtl"><h2 class="title">باقات وأسعار واضحة</h2><p class="lead">Monthly packages — أول حصة تجريبية مجانية، ومن غير أي التزام</p>
+<div class="pricegrid">
+<div class="pricecard"><h3>باقة البداية</h3><div class="amt">$36</div><p>شهريًا</p><ul><li>حصتان أسبوعيًا · 30 دقيقة</li><li>حصة فردية مباشرة 1:1</li><li>تقييم مستوى وخطة مخصصة</li><li>متابعة واتساب</li></ul></div>
+<div class="pricecard hot"><h3>⭐ الباقة الأساسية</h3><div class="amt">$54</div><p>شهريًا</p><ul><li>3 حصص أسبوعيًا · 30 دقيقة</li><li>حصة فردية مباشرة 1:1</li><li>تقرير تقدم شهري</li><li>شهادة تقدير للمتفوقين</li></ul></div>
+<div class="pricecard"><h3>الباقة المكثفة</h3><div class="amt">$80</div><p>شهريًا</p><ul><li>5 حصص أسبوعيًا · 30 دقيقة</li><li>حصة فردية مباشرة 1:1</li><li>متابعة أسبوعية وتقرير شهري</li><li>أولوية اختيار المواعيد</li></ul></div>
+</div><p class="lead">حصص 60 دقيقة متاحة، وخصومات للإخوة والعائلات — اسألنا على واتساب: 201102506862</p></section>
+<section class="section" id="faq">
     <h2 class="title" id="faqTitle"></h2>
     <div class="ornament" aria-hidden="true">✦</div>
     <div class="faq-list" id="faqList"></div>
