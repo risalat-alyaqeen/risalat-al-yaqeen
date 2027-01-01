@@ -348,8 +348,27 @@ body.dark .qtitle,body.dark .title,body.dark h2,body.dark h3{color:#E8C476!impor
 .langbar button{padding:8px 12px;font-size:13px}
 .bloggrid,.libgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto;padding:0 16px}
 @media(max-width:760px){.bloggrid,.libgrid{grid-template-columns:1fr}.langbar{top:auto;bottom:132px}}
+</style><style>/*upgrade-v8 contrast+drawer*/
+.qcard,.qcard *, .upcard,.upcard *{color:#14323b!important}
+.qcard h3,.upcard h3{color:#073F57!important;font-weight:900!important}
+section{padding-top:36px!important;padding-bottom:36px!important}
+.reveal{transition:all .8s ease}
+#drawerBtn{position:fixed;top:14px;inset-inline-start:12px;z-index:90;width:46px;height:46px;font-size:22px}
+#drawer{position:fixed;top:0;inset-inline-start:-300px;width:280px;height:100%;background:#073F57;color:#fff;z-index:95;transition:.35s;padding:24px;overflow:auto}
+#drawer.open{inset-inline-start:0}
+#drawer a{display:block;color:#fff!important;padding:13px 6px;border-bottom:1px solid rgba(255,255,255,.15);font-weight:800;text-decoration:none}
+.pricebadge{display:block;font-size:34px;font-weight:900;color:#E8C476;margin:8px 0}
+@media(max-width:760px){header nav{display:none!important}}
 </style></head>
-<body>
+<body><button id="drawerBtn" onclick="document.getElementById('drawer').classList.toggle('open')">☰</button>
+<aside id="drawer" dir="rtl"><h3 style="color:#E8C476">رسالة اليقين</h3>
+<a href="#top">الرئيسية</a><a href="#programs">البرامج</a><a href="#pricing">الباقات والأسعار</a><a href="#teachers">المعلمون</a><a href="#testimonials">آراء الطلاب</a><a href="#certificates">الشهادات</a><a href="#blogTitle">المدونة</a><a href="#trial">احجز حصة مجانية</a><a href="?admin=1">تسجيل دخول الأدمن</a>
+<a href="https://www.facebook.com/Rsyaqeen">فيسبوك</a><a href="https://www.instagram.com/rs_yaqeen">إنستجرام</a></aside>
+<script>
+document.querySelectorAll('#drawer a').forEach(a=>a.onclick=()=>document.getElementById('drawer').classList.remove('open'));
+let prices=['$36 / شهر','$54 / شهر','$80 / شهر'];
+document.querySelectorAll('.pricecard,.upcard').forEach((c,i)=>{if(i<3&&c.textContent.includes('أسبوع')&&!c.querySelector('.pricebadge')){let b=document.createElement('span');b.className='pricebadge';b.textContent=prices[i];c.prepend(b)}});
+</script>
 <header>
   <div class="wrap header-in">
     <a class="brand" href="#top" id="brandLink">
